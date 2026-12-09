@@ -30,6 +30,7 @@
   blurb: "Intuitive workflow editor for proteomics analysis and visualisation pipelines"
   section: "Biology tools"
   url: "https://yjzhng.github.io/open-bioware/apps/proteomeflow/"
+  icon: "apps/proteomeflow.svg"
   repo: "https://github.com/yjzhng/ProteomeFlow"
 
 - title: "UniOme"

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">ProteomeFlow icon</title>
+  <desc id="desc">A flowing chain of connected protein nodes</desc>
+  <defs>
+    <linearGradient id="bg" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#183b56"/>
+      <stop offset="1" stop-color="#126e82"/>
+    </linearGradient>
+    <linearGradient id="node" x1="62" y1="62" x2="194" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7d488"/>
+      <stop offset="1" stop-color="#f28f3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <path d="M61 82c28-34 50-34 68 0s40 34 66 0M61 174c28-34 50-34 68 0s40 34 66 0M61 82c28 34 50 34 68 0s40-34 66 0" fill="none" stroke="#a7e8e1" stroke-linecap="round" stroke-width="12" opacity=".9"/>
+  <circle cx="61" cy="82" r="20" fill="url(#node)"/>
+  <circle cx="128" cy="128" r="24" fill="url(#node)"/>
+  <circle cx="195" cy="174" r="20" fill="url(#node)"/>
+  <circle cx="195" cy="82" r="20" fill="url(#node)"/>
+  <circle cx="61" cy="174" r="20" fill="url(#node)"/>
+</svg>
